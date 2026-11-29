@@ -6401,6 +6401,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MenuPrincipal
       objectReference: {fileID: 0}
+    - target: {fileID: 2278512374270974481, guid: dd7eba7ef914ee4408d55059ead63b1c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2710065563210677829, guid: dd7eba7ef914ee4408d55059ead63b1c, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
