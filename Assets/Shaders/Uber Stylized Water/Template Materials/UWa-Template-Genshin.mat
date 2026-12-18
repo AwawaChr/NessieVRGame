@@ -30,6 +30,8 @@ Material:
   - _ENABLEPLANERREFLECTION
   - _ENABLEREFRACTION
   - _ENABLESHORELINE
+  - _ENABLEWAVE
+  - _ENABLE_UNDERWATERLAYER
   m_InvalidKeywords: []
   m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
@@ -37,7 +39,7 @@ Material:
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses: []
-  m_LockedProperties: 
+  m_LockedProperties: _SL_GradientDissolve
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -183,14 +185,14 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _1st_Wave_Height: 0.01
-    - _1st_Wave_Length: 3
+    - _1st_Wave_Height: 0.001
+    - _1st_Wave_Length: 1
     - _1st_Wave_Sharpness: 0.3
-    - _1st_Wave_Speed: 1
-    - _2nd_Wave_Height: 0.015
-    - _2nd_Wave_Length: 5
+    - _1st_Wave_Speed: 0.2
+    - _2nd_Wave_Height: 0.0015
+    - _2nd_Wave_Length: 25
     - _2nd_Wave_Sharpness: 0.3
-    - _2nd_Wave_Speed: 1.3
+    - _2nd_Wave_Speed: 0.5
     - _A: 11.3
     - _AffectedByMainColor: 1
     - _AlphaClip: 0
@@ -219,9 +221,9 @@ Material:
     - _Caustics_Distortion_Strength: 3
     - _Caustics_Fade: 5
     - _Caustics_Pan: 2
-    - _Caustics_Scale: 3
+    - _Caustics_Scale: 5
     - _Caustics_Start: 2
-    - _Caustics_Strength: 0.5
+    - _Caustics_Strength: 1
     - _ConformToGeometry: 1
     - _Cull: 2
     - _Depth_Distance: 1.26
@@ -241,8 +243,8 @@ Material:
     - _ENABLESHORELINE: 1
     - _ENABLESURFACEFOAM: 0
     - _ENABLEUNDERWATERLAYER: 0
-    - _ENABLEWAVE: 0
-    - _ENABLE_UNDERWATERLAYER: 0
+    - _ENABLEWAVE: 1
+    - _ENABLE_UNDERWATERLAYER: 1
     - _ENVIRONMENTREFLECTIONS_OFF: 1
     - _Enable_Intersection: 0
     - _Enable_SurfaceFoam: 0
@@ -291,10 +293,10 @@ Material:
     - _NormalPan: 0.1
     - _NormalStrength: 0.78
     - _NormalTile: 5
-    - _Normal_DistanceStrength: 0.2
-    - _Normal_Pan: 1.3
-    - _Normal_Scale: 3
-    - _Normal_Strength: 0.7
+    - _Normal_DistanceStrength: 2.2
+    - _Normal_Pan: 0.4
+    - _Normal_Scale: 0.43
+    - _Normal_Strength: 2.01
     - _Normal_Tile: 5
     - _ParalaxDepth: 30
     - _QueueControl: 0
@@ -305,7 +307,7 @@ Material:
     - _ReflectionFresnelStrength: 0.8
     - _Reflection_Distortion: 2.57
     - _Reflection_Fresnel: 6
-    - _Reflection_Strength: 0.813
+    - _Reflection_Strength: 1
     - _RefractionFadeDistance: 0.5
     - _RefractionStrength: 1
     - _Refraction_Distace_Mask: 0.5
@@ -318,11 +320,11 @@ Material:
     - _SL_CenterMask: 0.505
     - _SL_CenterMaskFade: 0.351
     - _SL_Depth: 0.47
-    - _SL_Dissolve: 1.17
+    - _SL_Dissolve: 1
     - _SL_EnableTrail: 0
     - _SL_ExplandNearShore: -0.635
-    - _SL_GradientDissolve: 0.44
-    - _SL_MaskScale: 0.91
+    - _SL_GradientDissolve: 1
+    - _SL_MaskScale: 1
     - _SL_Speed: -0.5
     - _SL_Thickness: 0.333
     - _SL_TrailFade: 0
@@ -355,8 +357,8 @@ Material:
     - _Specular_Spread: 0
     - _Specular_Strength: 20
     - _SrcBlend: 5
-    - _SurfFoam_AlphaBlend: 0
-    - _SurfFoam_Edge: 0.1
+    - _SurfFoam_AlphaBlend: 1
+    - _SurfFoam_Edge: 1
     - _SurfFoam_EdgeSmooth: 0.2
     - _SurfFoam_Scale: 3
     - _Surface: 1
@@ -463,7 +465,7 @@ Material:
     - _WaveDirection: {r: 1, g: 0, b: 0, a: 0}
     - _WaveDirection2nd: {r: 0, g: 0, b: 1, a: 0}
     - _WaveTopColor: {r: 1, g: 0.07585351, b: 0, a: 1}
-    - _Wave_Top_Color: {r: 0.29829118, g: 0.9207434, b: 0.9245283, a: 1}
+    - _Wave_Top_Color: {r: 0.76729554, g: 0.76729554, b: 0.76729554, a: 1}
     - _maskMinMax: {r: 0, g: 0.78, b: 0, a: 0}
     - _shoreTexSpeed: {r: 0.1, g: 0.1, b: 0, a: 0}
     - _shoreTexTile: {r: 1, g: 1, b: 0, a: 0}
